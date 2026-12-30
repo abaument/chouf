@@ -20,3 +20,5 @@ localement dans le navigateur utilisé.
 Les personnages et documents sont fictifs et conçus pour un jeu privé.
 
 <!-- Public deployment retry: 30 December 2026 -->
+
+<!-- clean pages retry 2026-12-30 -->
